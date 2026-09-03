@@ -11,7 +11,7 @@ module.exports = {
     ],
     'rules': {
         /**
-         * Plungins
+         * Plugins
          */
         // @include 黑名单
         'wechat-work/unused-mixins':

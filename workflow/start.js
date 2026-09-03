@@ -30,7 +30,7 @@ module.exports = (gulp, mix) => {
         // 常规启动任务
         const mainTasks = ['include', 'sass', 'watch'];
 
-        // 根据 broserSync 的类型加入对应的任务
+        // 根据 browserSync 的类型加入对应的任务
         if (mix.config.browserSync.browserSyncMod === 'server' || mix.config.browserSync.browserSyncMod === 'proxy') {
             mainTasks.push(mix.config.browserSync.browserSyncMod);
         }

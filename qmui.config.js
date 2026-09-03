@@ -24,7 +24,7 @@ module.exports = {
     },
 
     /**
-     * BrowerSync 设置
+     * BrowserSync 设置
      *
      */
     'browserSync': {
